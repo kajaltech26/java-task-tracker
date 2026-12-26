@@ -72,4 +72,7 @@ public class TaskManager {
             System.out.println("Error saving tasks: " + e.getMessage());
         }
     }
+    public List<Task> getTasks() {
+    return tasks;
+}
 }
